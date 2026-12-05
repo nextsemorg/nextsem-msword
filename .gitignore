@@ -1,3 +1,6 @@
 node_modules/
 .env
 .DS_Store
+
+# Rule 9 (GLOBAL.AGENTS.md): Exclude PDFs from Git/Firebase (store in Google Drive)
+*.pdf
